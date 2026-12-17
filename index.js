@@ -580,3 +580,4 @@ document.addEventListener("keydown", function (event) {
 // ---------------------------------------------------------
 applyTheme(loadTheme());
 renderShortcuts();
+
